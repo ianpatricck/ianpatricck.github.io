@@ -58,9 +58,8 @@ export default function Services() {
 
       <Text>
         Sou um programador com uma sólida experiência em desenvolvimento tanto
-        no Back-End e Front-end além de Mobile, tenho me especializado em
-        diversas tecnologias que permitem a criação de sistemas completos e de
-        alta performance.
+        no Back-End e Front-end, tenho me especializado em diversas tecnologias
+        que permitem a criação de sistemas completos e de alta performance.
       </Text>
 
       <br />
