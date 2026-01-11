@@ -12,6 +12,7 @@
     height: 100vh;
     padding: 2em;
     overflow-y: scroll;
+    overflow-x: hidden;
     scrollbar-color: var(--warning-color) var(--background-color);
     scrollbar-width: thin;
 }
