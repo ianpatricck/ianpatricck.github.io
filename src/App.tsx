@@ -22,7 +22,19 @@ function AppLoading() {
       <motion.div
         className={AppModule.loading__element}
         animate={{ y: [0, -50, 0] }}
-        transition={{ duration: 1.2, repeat: Infinity }}
+        transition={{ duration: 1.0, repeat: Infinity, ease: "easeIn" }}
+      ></motion.div>
+
+      <motion.div
+        className={AppModule.loading__element}
+        animate={{ y: [0, -50, 0] }}
+        transition={{ duration: 1.0, repeat: Infinity, ease: "easeInOut" }}
+      ></motion.div>
+
+      <motion.div
+        className={AppModule.loading__element}
+        animate={{ y: [0, -50, 0] }}
+        transition={{ duration: 1.0, repeat: Infinity, ease: "easeOut" }}
       ></motion.div>
     </div>
   );
