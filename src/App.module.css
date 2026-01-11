@@ -11,8 +11,9 @@
 }
 
 .loading__element {
-    height: 100px;
-    width: 100px;
+    margin: 0.5em;
+    height: 20px;
+    width: 20px;
     background: linear-gradient(
         to right,
         var(--primary-color),
