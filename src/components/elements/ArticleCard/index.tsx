@@ -32,7 +32,7 @@ export default function ArticleCard({
 
       <div className={Style.card_info}>
         <h1 className={Style.card__title}>{title}</h1>
-        <span className={Style.card__from}>@{from}</span>
+        <span className={Style.card__from}>{from}</span>
       </div>
     </a>
   );
