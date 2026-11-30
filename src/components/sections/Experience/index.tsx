@@ -30,8 +30,17 @@ export default function Experience() {
 
       <section>
         <ExperienceList
+        title="DESENVOLVEDOR PHP"
+        betweenText="Janeiro de 2026 - Trabalha atualmente"
+        company="Replikante Experience Ltda"
+        tasks={[
+          "Atua como programador/integrador PHP na melhoria dos processos de atendimento realizados por robôs.",
+          "Contribui na comunicação com clientes para entendimento e execução de demandas."
+        ]}/>
+
+        <ExperienceList
           title="ESTAGIÁRIO PROGRAMADOR PHP"
-          betweenText="Maio de 2025 - Trabalha atualmente"
+          betweenText="Maio de 2025 - Janeiro de 2026"
           company="Replikante Experience Ltda"
           tasks={[
             "Atua na criação de aplicações de apoio aos robôs de atendimento ou para os clientes.",
