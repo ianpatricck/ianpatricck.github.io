@@ -7,7 +7,7 @@
     );
 
     z-index: 1;
-    position: absolute;
+    position: fixed;
     width: 35vw;
     height: 100vh;
     padding: 2em;
