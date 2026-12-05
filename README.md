@@ -1,6 +1,6 @@
 # :technologist: Ian Patrick's portfolio
 
-:rocket: https://ianpatricck.github.io/
+:point_right: https://ianpatricck.github.io/
 
 Um portfolio pessoal e interativo desenvolvido para apresentar minha trajetória profissional, conhecimentos técnicos e projetos de interesse.
 
