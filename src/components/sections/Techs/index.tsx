@@ -64,6 +64,7 @@ export default function Techs() {
 
   return (
     <motion.div
+      id="techs"
       className={Style.techs}
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1, transition: { duration: 1 } }}

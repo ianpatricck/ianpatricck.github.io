@@ -97,6 +97,9 @@ export default function Monitor({ position, scale, rotation }: MonitorProps) {
       rotation={[rotation.x, rotation.y, rotation.z]}
       onPointerOver={() => setHovered(true)}
       onPointerLeave={() => setHovered(false)}
+      onClick={() => {
+        window.location.href = "#about-me";
+      }}
     >
       <primitive object={monitor.scene} />
       <meshPhongMaterial />

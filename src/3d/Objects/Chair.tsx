@@ -97,6 +97,9 @@ export default function Chair({ position, scale, rotation }: ChairProps) {
       rotation={[rotation.x, rotation.y, rotation.z]}
       onPointerOver={() => setHovered(true)}
       onPointerLeave={() => setHovered(false)}
+      onClick={() => {
+        window.location.href = "#articles"
+      }}
     >
       <primitive object={chair.scene} />
       <meshPhongMaterial />

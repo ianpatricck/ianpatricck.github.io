@@ -15,4 +15,5 @@
     overflow-x: hidden;
     scrollbar-color: var(--warning-color) var(--background-color);
     scrollbar-width: thin;
+    scroll-behavior: smooth;
 }

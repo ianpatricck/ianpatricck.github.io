@@ -101,6 +101,9 @@ export default function Keyboard({ position, scale, rotation }: KeyboardProps) {
       rotation={[rotation.x, rotation.y, rotation.z]}
       onPointerOver={() => setHovered(true)}
       onPointerLeave={() => setHovered(false)}
+      onClick={() => {
+        window.location.href = "#techs"
+      }}
     >
       <primitive object={keyboard.scene} />;
     </mesh>

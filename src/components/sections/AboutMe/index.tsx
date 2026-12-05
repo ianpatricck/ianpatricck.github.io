@@ -13,6 +13,7 @@ import { motion } from "motion/react";
 export default function AboutMe() {
   return (
     <motion.div
+      id="about-me"
       className={Style.about}
       initial={{
         x: -100,

@@ -97,6 +97,9 @@ export default function Laptop({ position, scale, rotation }: LaptopProps) {
       rotation={[rotation.x, rotation.y, rotation.z]}
       onPointerOver={() => setHovered(true)}
       onPointerLeave={() => setHovered(false)}
+      onClick={() => {
+        window.location.href = "#experience";
+      }}
     >
       <primitive object={laptop.scene} />
     </mesh>

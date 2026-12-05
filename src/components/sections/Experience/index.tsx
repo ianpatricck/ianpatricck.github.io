@@ -14,6 +14,7 @@ import { motion } from "motion/react";
 export default function Experience() {
   return (
     <motion.div
+      id="experience"
       className={Style.experience}
       initial={{
         opacity: 0,

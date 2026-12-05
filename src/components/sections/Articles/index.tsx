@@ -14,6 +14,7 @@ import { motion } from "motion/react";
 export default function Articles() {
   return (
     <motion.div
+      id="articles"
       className={Style.articles}
       initial={{
         opacity: 0,
